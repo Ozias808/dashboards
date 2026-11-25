@@ -94,13 +94,8 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./ozias808.github.io/dashboards/"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <span class="nav-link">
-<span class="menu-text">about.qmd</span>
-    </span>
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">home</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -147,13 +142,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><p><a href="https://ozias808.github.io/dashboards/candy.html">candy project</a></p></li>
 <li><p>Penguin Palmer Dashboard</p></li>
-<li><p><a href="ozias808.github.io">My website</a></p></li>
 </ul>
-<p>candy &lt;- candy |&gt; mutate(type ~ case_when( chocolate &amp; fruity ~ “both”, chocolate ~ “chocolate”, fruity ~ “fruity”, .default = “other”</p>
-<p>boxplot &lt;- ggplot(candy, aes(type, winpercent, color = type, fill = type)) + geom_boxplot(alpha = 0.15, width = 0.55, outlier.shape = NA) + geom_jitter(width = 0.1) + theme_minimal() + labs(y = “Win %”, x = “Candy Type”)</p>
-<p>ggplotly(boxplot)</p>
-<p>bar &lt;- ggplot(candy, aes(winpercent, reorder(competitorname, winpercent), fill = type)) + geom_col() + theme(axis.text.y = element_text(size = 4)) + labs(y = “Candy Name”, x = “Win %”)</p>
-<p>ggplotly(bar)</p>
 
 
 

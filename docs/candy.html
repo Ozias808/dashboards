@@ -84,6 +84,24 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
+<script src="site_libs/plotly-binding-4.12.1/plotly.js"></script>
+
+<script src="site_libs/typedarray-0.1/typedarray.min.js"></script>
+
+<script src="site_libs/jquery-3.5.1/jquery.min.js"></script>
+
+<link href="site_libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet">
+
+<script src="site_libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+
+<link href="site_libs/plotly-htmlwidgets-css-2.25.2/plotly-htmlwidgets.css" rel="stylesheet">
+
+<script src="site_libs/plotly-main-2.25.2/plotly-latest.min.js"></script>
+
 
 
 </head>
@@ -107,13 +125,8 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./ozias808.github.io"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <span class="nav-link">
-<span class="menu-text">about.qmd</span>
-    </span>
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">home</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -147,8 +160,8 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
 <!-- main -->
 
-<div class="bslib-grid-item html-fill-item bslib-grid" data-layout="fill" style="display: grid; grid-template-rows: minmax(3em, 15fr) minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
-<div class="bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr) minmax(3em, 1fr) minmax(3em, 1fr);
+<div class="bslib-grid-item html-fill-item bslib-grid" data-layout="fill" style="display: grid; grid-template-rows: minmax(3em, 15fr) minmax(3em, 85fr); grid-auto-columns: minmax(0, 1fr);">
+<div class="bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
 <div class="card valuebox cell bslib-card html-fill-container bslib-value-box bg-warning showcase-left-center" data-bslib-card-init="" data-require-bs-caller="card()">
 <div class="card-body html-fill-item html-fill-container">
@@ -166,43 +179,105 @@ Total Candies
 </div>
 </div>
 </div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="card valuebox cell bslib-card html-fill-container bslib-value-box showcase-left-center" data-bslib-card-init="" data-require-bs-caller="card()" style=" background: #E4572E;">
-<div class="card-body html-fill-item html-fill-container">
-<div data-icon="heart-fill" class="html-fill-item html-fill-container value-box-grid">
-<div class="value-box-showcase html-fill-item html-fill-container">
-
-<i class="bi bi-heart-fill"></i></div>
-<div class="value-box-area">
-<p class="value-box-title">
-Number of Fruity Candies
-</p>
-<p class="value-box-value">
-0
-</p>
-</div>
-</div>
-</div>
-<script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="card valuebox cell bslib-card html-fill-container bslib-value-box showcase-left-center" data-bslib-card-init="" data-require-bs-caller="card()" style=" background: #7B4B2A;">
-<div class="card-body html-fill-item html-fill-container">
-<div data-icon="heart" class="html-fill-item html-fill-container value-box-grid">
-<div class="value-box-showcase html-fill-item html-fill-container">
-
-<i class="bi bi-heart"></i></div>
-<div class="value-box-area">
-<p class="value-box-title">
-Number of Chocolate Candies
-</p>
-<p class="value-box-value">
-0
-</p>
-</div>
-</div>
-</div>
 <script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 </div>
-<div class="bslib-grid" style="display: grid; grid-template-columns: ;
+<div class="bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr) minmax(3em, 1fr);
 grid-auto-rows: minmax(0, 1fr);">
-<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
+<div class="card cell bslib-card html-fill-container" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<div class="plotly html-widget html-fill-item html-fill-container" id="htmlwidget-a43f779165bfb26f1292" style="width:100%;height:406px;"></div>
+<script type="application/json" data-for="htmlwidget-a43f779165bfb26f1292">{"x":{"data":[{"x":[0.86000001000000004,0.51099998000000002,0.11600000000000001,0.51099998000000002,0.51099998000000002,0.76700002,0.76700002,0.51099998000000002,0.32499999000000002,0.32499999000000002,0.51099998000000002,0.51099998000000002,0.32499999000000002,0.51099998000000002,0.034000002000000001,0.034000002000000001,0.32499999000000002,0.45300001000000001,0.46500000000000002,0.46500000000000002,0.46500000000000002,0.46500000000000002,0.093000001999999998,0.91799998000000005,0.91799998000000005,0.91799998000000005,0.51099998000000002,0.51099998000000002,0.51099998000000002,0.11600000000000001,0.104,0.27900001000000002,0.65100002000000001,0.65100002000000001,0.32499999000000002,0.51099998000000002,0.65100002000000001,0.44100001,0.86000001000000004,0.86000001000000004,0.91799998000000005,0.32499999000000002,0.76700002,0.76700002,0.97600001000000003,0.32499999000000002,0.76700002,0.65100002000000001,0.023,0.83700001000000002,0.11600000000000001,0.27900001000000002,0.65100002000000001,0.65100002000000001,0.65100002000000001,0.96499997000000004,0.86000001000000004,0.068999998000000007,0.27900001000000002,0.081000000000000003,0.22,0.22,0.97600001000000003,0.11600000000000001,0.65100002000000001,0.65100002000000001,0.11600000000000001,0.11600000000000001,0.22,0.057999997999999997,0.76700002,0.32499999000000002,0.11600000000000001,0.755,0.32499999000000002,0.51099998000000002,0.010999999999999999,0.32499999000000002,0.255,0.90600002000000002,0.11600000000000001,0.11600000000000001,0.31299999000000001,0.26699999000000002,0.84799999000000004],"y":[66.971725000000006,67.602936,32.261085999999999,46.116504999999997,52.341464999999999,50.347546000000001,56.914546999999999,23.417824,38.010962999999997,34.517681000000003,38.975037,36.017628000000002,24.524988,42.272075999999998,39.460555999999997,43.088923999999999,39.185504999999999,46.783347999999997,57.11974,34.158957999999998,51.412430000000001,42.178772000000002,55.375453999999998,62.284481,56.490501000000002,59.236122000000002,28.127438999999999,57.219250000000002,76.768600000000006,41.389557000000003,39.141055999999999,52.911391999999999,71.465050000000005,66.574584999999999,46.411715999999998,55.064072000000003,73.099556000000007,60.800700999999997,64.353340000000003,47.829754000000001,54.526451000000002,55.354045999999997,70.735641000000001,66.470680000000002,22.445340999999999,39.446800000000003,46.296596999999998,69.483788000000004,37.722335999999999,41.265510999999996,37.348522000000003,81.866257000000004,84.180289999999999,73.434989999999999,72.887900999999999,35.290756000000002,65.716285999999997,29.703690999999999,42.849144000000003,34.722000000000001,63.085140000000003,55.103695000000002,37.887188000000002,45.995826999999998,76.673782000000003,59.529251000000002,59.863998000000002,52.825946999999999,67.037627999999998,34.578991000000002,33.437550000000002,32.230995,27.303864999999998,54.861111000000001,48.982650999999997,43.068897,45.736747999999999,49.653503000000001,47.173228999999999,81.642914000000005,45.466282,39.011898000000002,44.375518999999997,41.904308,49.524113],"text":["100 Grand","3 Musketeers","One dime","One quarter","Air Heads","Almond Joy","Baby Ruth","Boston Baked Beans","Candy Corn","Caramel Apple Pops","Charleston Chew","Chewey Lemonhead Fruit Mix","Chiclets","Dots","Dum Dums","Fruit Chews","Fun Dip","Gobstopper","Haribo Gold Bears","Haribo Happy Cola","Haribo Sour Bears","Haribo Twin Snakes","Hershey's Kisses","Hershey's Krackel","Hershey's Milk Chocolate","Hershey's Special Dark","Jawbusters","Junior Mints","Kit Kat","Laffy Taffy","Lemonhead","Lifesavers big ring gummies","Peanut butter M&M's","M&M's","Mike & Ike","Milk Duds","Milky Way","Milky Way Midnight","Milky Way Simply Caramel","Mounds","Mr Good Bar","Nerds","Nestle Butterfinger","Nestle Crunch","Nik L Nip","Now & Later","Payday","Peanut M&Ms","Pixie Sticks","Pop Rocks","Red vines","Reese's Miniatures","Reese's Peanut Butter cup","Reese's pieces","Reese's stuffed with pieces","Ring pop","Rolo","Root Beer Barrels","Runts","Sixlets","Skittles original","Skittles wildberry","Nestle Smarties","Smarties candy","Snickers","Snickers Crisper","Sour Patch Kids","Sour Patch Tricksters","Starburst","Strawberry bon bons","Sugar Babies","Sugar Daddy","Super Bubble","Swedish Fish","Tootsie Pop","Tootsie Roll Juniors","Tootsie Roll Midgies","Tootsie Roll Snack Bars","Trolli Sour Bites","Twix","Twizzlers","Warheads","Welch's Fruit Snacks","Werther's Original Caramel","Whoppers"],"type":"scatter","mode":"markers","marker":{"autocolorscale":false,"color":"rgba(0,0,0,1)","opacity":1,"size":3.7795275590551185,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)"}},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null}],"layout":{"margin":{"t":40.840182648401829,"r":7.3059360730593621,"b":37.260273972602747,"l":37.260273972602747},"paper_bgcolor":"rgba(255,255,255,1)","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724},"title":{"text":"Best Bang for Your Buck","font":{"color":"rgba(0,0,0,1)","family":"","size":17.534246575342465},"x":0,"xref":"paper"},"xaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[-0.037250000500000005,1.0242500105000001],"tickmode":"array","ticktext":["0.00","0.25","0.50","0.75","1.00"],"tickvals":[0,0.25,0.5,0.75,1],"categoryorder":"array","categoryarray":["0.00","0.25","0.50","0.75","1.00"],"nticks":null,"ticks":"","tickcolor":null,"ticklen":3.6529680365296811,"tickwidth":0,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"y","title":{"text":"Price %","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"yaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[19.358593549999998,87.267037450000004],"tickmode":"array","ticktext":["20","40","60","80"],"tickvals":[20,40,60.000000000000014,80],"categoryorder":"array","categoryarray":["20","40","60","80"],"nticks":null,"ticks":"","tickcolor":null,"ticklen":3.6529680365296811,"tickwidth":0,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.689497716894984},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"x","title":{"text":"Win %","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"shapes":[],"showlegend":false,"legend":{"bgcolor":null,"bordercolor":null,"borderwidth":0,"font":{"color":"rgba(0,0,0,1)","family":"","size":11.68949771689498}},"hovermode":"closest","barmode":"relative"},"config":{"doubleClick":"reset","modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"source":"A","attrs":{"430461665a82":{"x":{},"y":{},"text":{},"type":"scatter"}},"cur_data":"430461665a82","visdat":{"430461665a82":["function (y) ","x"]},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="card cell bslib-card html-fill-container" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<div class="cell-output-display html-fill-item html-fill-container">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Candy Name</th>
+<th style="text-align: right;">Price %</th>
+<th style="text-align: right;">Win %</th>
+<th style="text-align: right;">Value Score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Tootsie Roll Midgies</td>
+<td style="text-align: right;">0.011</td>
+<td style="text-align: right;">45.73675</td>
+<td style="text-align: right;">2177.9404</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pixie Sticks</td>
+<td style="text-align: right;">0.023</td>
+<td style="text-align: right;">37.72234</td>
+<td style="text-align: right;">1143.1011</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Fruit Chews</td>
+<td style="text-align: right;">0.034</td>
+<td style="text-align: right;">43.08892</td>
+<td style="text-align: right;">979.2937</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Dum Dums</td>
+<td style="text-align: right;">0.034</td>
+<td style="text-align: right;">39.46056</td>
+<td style="text-align: right;">896.8308</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hershey’s Kisses</td>
+<td style="text-align: right;">0.093</td>
+<td style="text-align: right;">55.37545</td>
+<td style="text-align: right;">537.6258</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Strawberry bon bons</td>
+<td style="text-align: right;">0.058</td>
+<td style="text-align: right;">34.57899</td>
+<td style="text-align: right;">508.5146</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sour Patch Kids</td>
+<td style="text-align: right;">0.116</td>
+<td style="text-align: right;">59.86400</td>
+<td style="text-align: right;">475.1111</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sour Patch Tricksters</td>
+<td style="text-align: right;">0.116</td>
+<td style="text-align: right;">52.82595</td>
+<td style="text-align: right;">419.2535</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sixlets</td>
+<td style="text-align: right;">0.081</td>
+<td style="text-align: right;">34.72200</td>
+<td style="text-align: right;">381.5604</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Root Beer Barrels</td>
+<td style="text-align: right;">0.069</td>
+<td style="text-align: right;">29.70369</td>
+<td style="text-align: right;">375.9961</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
 
 </div>
 </div>

@@ -6,4 +6,4 @@ format: html
 
 - [candy project](https://ozias808.github.io/dashboards/candy.html)
 
-- Penguin Palmer Dashboard
+- Final Project
