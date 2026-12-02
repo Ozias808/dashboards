@@ -12,6 +12,7 @@ format:
 
 library(tidyverse)
 library(readr); library(janitor)
+library(plotly)
 students_por <- read_delim("data/student-por.csv", delim = ";") |> 
   clean_names()
 
@@ -21,4 +22,54 @@ students_mat <- read_delim("data/student-mat.csv", delim = ";") |>
 
 ```
 
-# Row 1
+# Page 1
+
+```{r}
+
+
+
+scatter <- students_mat |>
+  filter(higher == "yes", medu < 4) |>
+  ggplot(aes(x = factor(medu))) +
+  geom_bar(fill = "steelblue") +
+  labs(
+    title = "Students Wanting Higher Education",
+    x = "Mother's Education Level (0–3)",
+    y = "Number of Students"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+```
+
+```{r}
+scatter <- students_mat |>
+  filter(higher == "yes", fedu < 4) |>
+  ggplot(aes(x = factor(fedu))) +
+  geom_bar(fill = "steelblue") +
+  labs(
+    title = "Students Wanting Higher Education",
+    x = "Father's Education Level (0–3)",
+    y = "Number of Students"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+```
+
+# Page 2
+
+```{r}
+scatter <- students_mat |>
+  filter(higher == "yes", medu == 4) |>
+  ggplot(aes(x = factor(medu))) +
+  geom_bar(fill = "steelblue") +
+  labs(
+    title = "Students Wanting Higher Education",
+    x = "Mother's Education Level (4)",
+    y = "Number of Students"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+```
