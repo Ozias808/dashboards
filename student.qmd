@@ -32,10 +32,25 @@ scatter <- students_mat |>
   filter(higher == "yes", medu < 4) |>
   ggplot(aes(x = factor(medu))) +
   geom_bar(fill = "steelblue") +
+  ylim(0, 150) +
   labs(
     title = "Students Wanting Higher Education",
     x = "Mother's Education Level (0–3)",
-    y = "Number of Students"
+    y = "Students Saying Yes"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+
+scatter <- students_mat |>
+  filter(higher == "no", medu < 4) |>
+  ggplot(aes(x = factor(medu))) +
+  geom_bar(fill = "steelblue") +
+  ylim(0, 150) +
+  labs(
+    title = "Students Not Wanting Higher Education",
+    x = "Mother's Education Level (0–3)",
+    y = "Students Saying No"
   ) +
   theme_minimal()
 
@@ -47,10 +62,25 @@ scatter <- students_mat |>
   filter(higher == "yes", fedu < 4) |>
   ggplot(aes(x = factor(fedu))) +
   geom_bar(fill = "steelblue") +
+  ylim(0, 150) +
   labs(
     title = "Students Wanting Higher Education",
     x = "Father's Education Level (0–3)",
-    y = "Number of Students"
+    y = "Students Saying Yes"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+
+scatter <- students_mat |>
+  filter(higher == "no", fedu < 4) |>
+  ggplot(aes(x = factor(fedu))) +
+  geom_bar(fill = "steelblue") +
+  ylim(0, 150) +
+  labs(
+    title = "Students Not Wanting Higher Education",
+    x = "Father's Education Level (0–3)",
+    y = "Students Saying No"
   ) +
   theme_minimal()
 
@@ -64,10 +94,55 @@ scatter <- students_mat |>
   filter(higher == "yes", medu == 4) |>
   ggplot(aes(x = factor(medu))) +
   geom_bar(fill = "steelblue") +
+  ylim(0, 150)
   labs(
     title = "Students Wanting Higher Education",
     x = "Mother's Education Level (4)",
-    y = "Number of Students"
+    y = "Students Saying Yes"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+
+scatter <- students_mat |>
+  filter(higher == "no", medu == 4) |>
+  ggplot(aes(x = factor(medu))) +
+  geom_bar(fill = "steelblue") +
+  ylim(0, 150) +
+  labs(
+    title = "Students Not Wanting Higher Education",
+    x = "Mother's Education Level (4)",
+    y = "Students Saying No"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+```
+
+```{r}
+scatter <- students_mat |>
+  filter(higher == "yes", fedu == 4) |>
+  ggplot(aes(x = factor(fedu))) +
+  geom_bar(fill = "steelblue") +
+  ylim(0, 100) +
+  labs(
+    title = "Students Wanting Higher Education",
+    x = "Father's Education Level (4)",
+    y = "Students Saying Yes"
+  ) +
+  theme_minimal()
+
+ggplotly(scatter)
+
+scatter <- students_mat |>
+  filter(higher == "no", fedu == 4) |>
+  ggplot(aes(x = factor(fedu))) +
+  geom_bar(fill = "steelblue") +
+  ylim(0, 100) +
+  labs(
+    title = "Students Wanting Higher Education",
+    x = "Father's Education Level (4)",
+    y = "Students Saying No"
   ) +
   theme_minimal()
 
