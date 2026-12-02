@@ -6,4 +6,4 @@ format: html
 
 - [candy project](https://ozias808.github.io/dashboards/candy.html)
 
-- Final Project
+- [Final Project](https://ozias808.github.io/dashboards/student.html)
